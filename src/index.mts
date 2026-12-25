@@ -1,6 +1,6 @@
+import {createConnection, isIP, type Socket} from 'net';
 import type {ILoggerLike} from '@luolapeikko/logger-type';
 import {Err, type IResult, Ok} from '@luolapeikko/result-option';
-import {createConnection, isIP, type Socket} from 'net';
 import {srvRecordResult} from './dnsSrv.mjs';
 import type {IAddress, IHandshakeData, IMinecraftData} from './interfaces.mjs';
 import {createHandshakePacket, createPingPacket} from './minecraftPackets.mjs';

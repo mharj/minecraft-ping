@@ -1,0 +1,8 @@
+pre-commit:
+  parallel: false
+  jobs:
+    - run: pnpm run format
+    - run: pnpm run lint
+    - run: pnpm run validate
+    - run: pnpm test
+    - run: git update-index --again
