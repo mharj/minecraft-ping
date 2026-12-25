@@ -26,8 +26,8 @@ describe('minecraft', () => {
 		expect(data.players).to.contain.keys('online', 'max');
 		expect(data.version).to.have.all.keys('name', 'protocol');
 	});
-	it('should connect eu.mineplex.com', async () => {
-		const data = await pingUri(Promise.resolve('minecraft://eu.mineplex.com'));
+	it('should connect hub.manacube.com', async () => {
+		const data = await pingUri(Promise.resolve('minecraft://hub.manacube.com'));
 		expect(data).not.to.be.eq(null);
 		expect(data).to.have.all.keys('description', 'players', 'version', 'ping', 'favicon');
 		expect(data.description).to.have.all.keys('text', 'extra');
